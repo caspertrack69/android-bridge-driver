@@ -31,7 +31,9 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
-/docs
+/docs/*
+!/docs/changelog.md
+!/docs/android-bridge-driver.md
 /coverage/
 
 # Symbolication related

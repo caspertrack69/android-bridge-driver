@@ -1,16 +1,21 @@
-# bridge
+# AndroidBridgeDriver
 
-A new Flutter project.
+Flutter Android app that exposes a local POS print bridge at `127.0.0.1`.
 
-## Getting Started
+The app receives receipt JSON from a hosted web POS, validates the local bridge token, converts the receipt to ESC/POS bytes, and sends it to a paired Bluetooth Classic/SPP thermal printer.
 
-This project is a starting point for a Flutter application.
+## Quick Start
 
-A few resources to get you started if this is your first Flutter project:
+```powershell
+flutter pub get
+flutter test
+flutter build apk --debug
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Install `build/app/outputs/flutter-apk/app-debug.apk` on an Android tablet, pair the printer in Android Bluetooth settings, open AndroidBridgeDriver, grant Bluetooth permission, select the printer, then run Test Print.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Docs
+
+- [Implementation notes](docs/android-bridge-driver.md)
+- [Changelog](docs/changelog.md)
+- [Original brief](docs/brieft.md)
